@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Chen",
+    "department": "Engineering",
+    "title": "Senior Engineer"
+  },
+  {
+    "id": "2",
+    "name": "Bob Martinez",
+    "department": "Sales",
+    "title": "Account Manager"
+  },
+  {
+    "id": "3",
+    "name": "Carol Tan",
+    "department": "Product",
+    "title": "Product Manager"
+  }
+]

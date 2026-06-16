@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "performance": {
+    "bands": [
+      { "score": 5, "label": "Exceeds expectations",         "min": 1.20, "max": null },
+      { "score": 4, "label": "Strong performance",           "min": 1.01, "max": 1.20 },
+      { "score": 3, "label": "Meets expectations",           "min": 0.90, "max": 1.01 },
+      { "score": 2, "label": "Partially meets expectations", "min": 0.70, "max": 0.90 },
+      { "score": 1, "label": "Below expectations",           "min": null, "max": 0.70 }
+    ]
+  },
+  "potential": {
+    "bands": [
+      { "score": 5, "label": "Ready for promotion in 0-1 year", "min": 0.0, "max": 1.0 },
+      { "score": 4, "label": "Ready in 1-2 years",              "min": 1.0, "max": 2.0 },
+      { "score": 3, "label": "Moderate growth potential",       "min": 2.0, "max": 3.0 },
+      { "score": 2, "label": "Low growth potential",            "min": 3.0, "max": 4.0 },
+      { "score": 1, "label": "Limited potential",               "min": 4.0, "max": null }
+    ]
+  },
+  "nine_box": {
+    "level_bands": [
+      { "level": 1, "scores": [1, 2] },
+      { "level": 2, "scores": [3] },
+      { "level": 3, "scores": [4, 5] }
+    ],
+    "boxes": {
+      "1": { "name_cn": "未胜任者", "name_en": "Underperformer" },
+      "2": { "name_cn": "关注员工", "name_en": "Watch Employee" },
+      "3": { "name_cn": "待发展者", "name_en": "To-Be-Developed" },
+      "4": { "name_cn": "基本胜任", "name_en": "Basically Competent" },
+      "5": { "name_cn": "中坚力量", "name_en": "Core Backbone" },
+      "6": { "name_cn": "明日之星", "name_en": "Rising Star" },
+      "7": { "name_cn": "熟练员工", "name_en": "Skilled Employee" },
+      "8": { "name_cn": "绩效之星", "name_en": "Performance Star" },
+      "9": { "name_cn": "明星人才", "name_en": "Star Talent" }
+    }
+  }
+}
